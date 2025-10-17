@@ -12,7 +12,8 @@ WARM_BOOT	:=	no
 
 # DDR build parameters
 NUM_OF_DDRC		:=	1
-CONFIG_DDR_NODIMM	:=	1
+CONFIG_DDR_NODIMM	:=	0
+CONFIG_STATIC_DDR	:=	1
 DDR_ECC_EN		:=	yes
 
 # On-board flash
